@@ -1,0 +1,80 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Roboto:wght@400;500;700&display=swap');
+
+:root{
+    --bg:#080d1b;
+    --panel:#111d35;
+    --cyan:#39e6ff;
+    --purple:#9b5cff
+}
+
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    background:radial-gradient(circle at top,#172b50 0,#080d1b 55%);
+    color:#eef7ff;
+    font-family:Roboto,Arial,sans-serif;
+    min-height:100vh
+}
+
+.navbar-brand,h1{
+    font-family:Orbitron,Arial,sans-serif
+}
+
+.navbar{
+    border-bottom:1px solid #294565
+}
+
+.hero-menu{
+    padding-top:90px!important;
+    padding-bottom:75px!important
+}
+    
+.hero-menu h1{
+    color:#fff;
+    text-shadow:0 0 22px #39e6ff66
+}
+
+.hero-menu p{
+    max-width:650px;
+    color:#c5d5e8
+}
+
+.btn-neon{background:linear-gradient(90deg,#14b8d4,#7653ef);
+    border:0;color:white;
+    font-weight:700;
+    box-shadow:0 0 22px #39e6ff44
+}
+    
+.btn-neon:hover{
+    color:white;
+    transform:translateY(-2px)
+}
+
+.gamer-card{
+    background:linear-gradient(145deg,#142541,#0e172a);
+    color:#eef7ff;border:1px solid #2b496a;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.25s
+}
+
+.gamer-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 12px 30px #0008
+}
+
+.cover-img{
+    height:230px;
+    object-fit:cover
+}
+
+.gamer-card p{
+    color:#bdcce0
+}
+
+footer{
+    color:#90a7c4;
+    border-top:1px solid #223a59
+}

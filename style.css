@@ -1,0 +1,87 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Roboto:wght@400;500;700&display=swap');
+
+body{
+    background:linear-gradient(135deg,#071326,#101c38 55%,#24134a);
+    color:#edf5ff;
+    font-family:Roboto,Arial,sans-serif
+}
+
+.navbar{
+    border-bottom:1px solid #304565
+}
+
+.navbar-brand,h1{
+    font-family:Orbitron,Arial,sans-serif
+}
+
+header h1{
+    color:#fff;
+    text-shadow:0 0 24px #6b69ff88
+}
+
+header p{
+    max-width:720px;
+    margin:auto;
+    color:#c4d4e9
+}
+
+.btn-game{
+    background:linear-gradient(90deg,#00bcd4,#7655e8);
+    color:white;
+    border:0;
+    font-weight:700
+}
+
+.btn-game:hover{
+    color:white;
+    filter:brightness(1.12)
+}
+
+.glass{background:#101e36cc;
+    border:1px solid #345274;
+    border-radius:20px;
+    box-shadow:0 12px 30px #0005
+}
+
+.glass p{
+    color:#c7d5e8;
+    line-height:1.75
+}
+
+.glass a{
+    color:#52e5ff
+}
+
+.game-image{
+    max-height:390px;
+    width:100%;
+    object-fit:cover;
+    border:1px solid #496184
+}
+
+footer{
+    color:#91a8c5;
+    border-top:1px solid #263d5b
+}
+
+footer a{
+    color:#59dff5
+}
+
+/* Saludo de usuario y galería de juegos */
+.user-greeting{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;margin:4px 10px 4px 0;border:1px solid #4b8bba;border-radius:999px;background:linear-gradient(120deg,#142d50,#31245d);box-shadow:0 0 18px #39e6ff22;color:#fff}
+.user-greeting small,.user-greeting strong{display:block;line-height:1.15}.user-greeting small{font-size:.68rem;color:#8deaff;letter-spacing:1px;text-transform:uppercase}.user-greeting strong{font-size:.9rem}.user-avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#14b8d4,#7653ef);font-size:1.15rem}
+.game-card{overflow:hidden;border:1px solid #36547b;border-radius:19px;background:linear-gradient(145deg,#142541,#0b1529);box-shadow:0 12px 28px #0005;transition:transform .25s,box-shadow .25s}.game-card:hover{transform:translateY(-7px);box-shadow:0 18px 34px #0008}.game-card>a{display:block;position:relative;overflow:hidden}.game-card img{width:100%;height:175px;object-fit:cover;transition:transform .35s}.game-card:hover img{transform:scale(1.07)}.game-card p{min-height:72px;color:#c7d5e8;font-size:.92rem}.game-card h3{color:#fff}.play-badge{position:absolute;right:12px;bottom:12px;padding:7px 12px;border-radius:20px;background:#06b6d4;color:#041326;font-weight:800;font-size:.78rem}.section-kicker{display:inline-block;margin-bottom:9px;color:#5ce8ff;font-size:.75rem;font-weight:800;letter-spacing:2px}.navbar .nav-link.active{color:#55e8ff!important}
+@media(max-width:991px){.user-greeting{margin:10px 0}}
+
+
+/* Galería ampliada y sección de sugerencias */
+.comment-form .form-control{background:#0b172b;border:1px solid #456287;color:#fff;border-radius:12px}
+.comment-form .form-control:focus{background:#0b172b;color:#fff;border-color:#32cce8;box-shadow:0 0 0 .2rem #32cce833}
+.comment-form .form-control::placeholder{color:#8fa6c2}
+.comment-item{padding:16px 18px;margin-bottom:12px;border:1px solid #36547b;border-radius:14px;background:#0b172b99}
+.comment-item strong{color:#75eaff}.comment-item small{color:#9db1cb}.comment-item p{color:#e1ebf8;line-height:1.65;overflow-wrap:anywhere}
+.game-card .p-3{min-height:220px}
+.game-card p{min-height:76px}
+#comentarios{scroll-margin-top:90px}
